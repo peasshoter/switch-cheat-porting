@@ -1,5 +1,7 @@
 # switch-cheat-porting
 
+[![skills.sh](https://skills.sh/b/peasshoter/switch-cheat-porting?style=for-the-badge)](https://skills.sh/peasshoter/switch-cheat-porting/switch-cheat-porting)
+
 一个用于把 Switch 金手指（Atmosphère / Breeze 的 `<BuildID>.txt`）从旧游戏版本适配到新版本的 Agent Skill。
 
 > 已用真实案例在 Atmosphère 实机验证：**Warhammer Survivors 2.1.2 → 3.0.0**，Build ID `83621B313B2FB3C8` → `436A62A2B2436E4E`。适配后的金手指经用户确认可用。
